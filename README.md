@@ -1,6 +1,10 @@
+<div align="center">
+
 # JAX for Machine Learning and CLIP
 
 **A hands-on JAX notebook collection by Abdul Basit.** Start with regression and classification, then trace how a CLIP-style model would compare an image with its caption.
+
+</div>
 
 > **Problem.** How do you go from fitting a model with JAX arrays and gradients to building a system that compares images and text?
 >
